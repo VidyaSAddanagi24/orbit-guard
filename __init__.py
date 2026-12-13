@@ -1,1 +1,0 @@
-"""ORBITGUARD core package."""
